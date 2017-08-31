@@ -9,12 +9,4 @@ I envision that I'll use it in several ways;
      * to help me with date and time as I communicate with friends around the world
      * for the fun of it - using Stardate, Shire calendar and others
 
-## Project parts:
-### Events
-### Various calendars for use;
-* Gregorian
-* Jewish
-* Japanese calendar - The "Chinese" lunar calendar has quite a number of variants so I'm picking to use the Japanese version.  Many of these countries now mainly use the Gregorian calendar for many things but save their calendar for events, cultural and otherwise.
-* Shire calendar from Tolkein
-* Stardate calendar from StarTrek
-
+As I search the internet I have found a lot of python code to convert date and times between various calendars that are open source so I'll note source of the code for all the various modules while adding my own for calendars which don't already have code.
